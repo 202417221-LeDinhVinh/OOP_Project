@@ -1,0 +1,21 @@
+{
+  "theme": "base",
+  "fontSize": 28,
+  "themeVariables": {
+    "fontFamily": "Arial, Helvetica, sans-serif",
+    "fontSize": "28px"
+  },
+  "htmlLabels": false,
+  "class": {
+    "htmlLabels": false
+  },
+  "flowchart": {
+    "htmlLabels": false
+  },
+  "sequence": {
+    "mirrorActors": false,
+    "messageFontSize": 28,
+    "actorFontSize": 28,
+    "noteFontSize": 26
+  }
+}
